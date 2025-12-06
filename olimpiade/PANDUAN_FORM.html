@@ -1,0 +1,552 @@
+<!-- CONTOH PENGGUNAAN FORM REGISTRASI TENSAILICIOUS 2026 -->
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contoh Penggunaan Form</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Segoe UI', 'Trebuchet MS', sans-serif;
+            background: linear-gradient(135deg, #f5f5f0 0%, #e8e8e0 100%);
+            padding: 2rem;
+            line-height: 1.6;
+        }
+        
+        .guide-container {
+            max-width: 900px;
+            margin: 0 auto;
+            background: white;
+            padding: 3rem;
+            border-radius: 15px;
+            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.1);
+        }
+        
+        h1 {
+            color: #0d4b35;
+            margin-bottom: 1rem;
+            font-size: 2rem;
+            text-shadow: 0 0 10px rgba(212, 175, 55, 0.3);
+        }
+        
+        h2 {
+            color: #5a3a7f;
+            margin-top: 2rem;
+            margin-bottom: 1rem;
+            font-size: 1.5rem;
+        }
+        
+        h3 {
+            color: #1a7f5e;
+            margin-top: 1.5rem;
+            margin-bottom: 0.75rem;
+        }
+        
+        .intro-text {
+            background: linear-gradient(135deg, rgba(212, 175, 55, 0.1) 0%, rgba(63, 185, 131, 0.1) 100%);
+            padding: 1.5rem;
+            border-left: 4px solid #d4af37;
+            border-radius: 8px;
+            margin-bottom: 2rem;
+        }
+        
+        .code-block {
+            background: #1a1a1a;
+            color: #80ff00;
+            padding: 1.5rem;
+            border-radius: 8px;
+            margin: 1rem 0;
+            overflow-x: auto;
+            font-family: 'Courier New', monospace;
+            font-size: 0.9rem;
+            line-height: 1.5;
+        }
+        
+        .step-section {
+            background: var(--bg-light, #f5f5f0);
+            padding: 1.5rem;
+            border-radius: 8px;
+            margin: 1.5rem 0;
+            border: 2px solid #3fb983;
+        }
+        
+        .highlight {
+            background: #ffd700;
+            padding: 0.2rem 0.4rem;
+            border-radius: 3px;
+            color: #1a1a1a;
+            font-weight: bold;
+        }
+        
+        .nav-link {
+            color: #0d4b35;
+            text-decoration: none;
+            font-weight: 600;
+            border-bottom: 2px solid #d4af37;
+            padding-bottom: 0.2rem;
+        }
+        
+        .nav-link:hover {
+            color: #5a3a7f;
+        }
+        
+        ul, ol {
+            margin-left: 2rem;
+            margin-bottom: 1rem;
+        }
+        
+        li {
+            margin-bottom: 0.5rem;
+        }
+        
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 1.5rem 0;
+        }
+        
+        th, td {
+            padding: 0.75rem;
+            text-align: left;
+            border: 1px solid #ddd;
+        }
+        
+        th {
+            background: #0d4b35;
+            color: white;
+        }
+        
+        tr:nth-child(even) {
+            background: #f5f5f0;
+        }
+        
+        .button-example {
+            display: inline-block;
+            background: linear-gradient(135deg, #3fb983 0%, #1a7f5e 100%);
+            color: white;
+            padding: 0.75rem 1.5rem;
+            border-radius: 8px;
+            text-decoration: none;
+            margin: 1rem 1rem 1rem 0;
+            cursor: pointer;
+            border: none;
+            font-weight: 600;
+        }
+        
+        .button-example:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 0 20px rgba(212, 175, 55, 0.6);
+        }
+    </style>
+</head>
+<body>
+    <div class="guide-container">
+        <h1>📚 Panduan Implementasi Form TENSAILICIOUS 2026</h1>
+        
+        <div class="intro-text">
+            <p>
+                <strong>Selamat datang!</strong> Panduan ini menjelaskan cara kerja form registrasi TENSAILICIOUS 2026 
+                dengan tema Magical Forest. Form ini terdiri dari 3 ritual yang harus diselesaikan untuk melakukan pendaftaran.
+            </p>
+        </div>
+
+        <h2>🎯 Ringkasan Cepat</h2>
+        <p>
+            Sistem registrasi TENSAILICIOUS 2026 menggunakan pendekatan <span class="highlight">3-Step Form</span> 
+            dengan validasi dinamis dan perhitungan harga otomatis. Setiap langkah disebut "Ritual" untuk mengikuti tema magical forest.
+        </p>
+
+        <h2>⚔️ RITUAL 1: MEMILIH QUEST</h2>
+        <div class="step-section">
+            <h3>Apa yang Terjadi?</h3>
+            <p>Peserta memilih kategori kompetisi mereka dengan 4 dropdown:</p>
+            <ul>
+                <li><strong>Jenjang Pendidikan</strong>: SMA/MA, SMP/MTs, atau SD/MI</li>
+                <li><strong>Olimpiade</strong>: TENSAI 15th (akademik) atau TENLICIOUS 12th (non-akademik)</li>
+                <li><strong>Kategori Lomba</strong>: Dinamis berubah sesuai pilihan sebelumnya</li>
+                <li><strong>Tingkat Kompetisi</strong>: Nasional, Internasional, Provinsi, atau Kota (tergantung pilihan)</li>
+            </ul>
+
+            <h3>Fitur Otomatis:</h3>
+            <ul>
+                <li>✅ Harga ditampilkan otomatis (Rp 75,000 / Rp 70,000 / Rp 60,000 / $10 USD)</li>
+                <li>✅ Kategori lomba berubah dinamis sesuai jenjang & olimpiade</li>
+                <li>✅ Validasi: Semua field harus diisi sebelum melanjutkan</li>
+            </ul>
+
+            <h3>Contoh Alur:</h3>
+            <ol>
+                <li>User pilih "SMA/MA" → dropdown olimpiade menjadi aktif</li>
+                <li>User pilih "TENSAI 15th" → dropdown kategori berisi kategori akademik</li>
+                <li>User pilih kategori → dropdown tingkat berisi "Nasional" dan "Internasional"</li>
+                <li>User pilih tingkat → harga otomatis ditampilkan</li>
+            </ol>
+
+            <h3>Data yang Dikumpulkan:</h3>
+            <table>
+                <tr>
+                    <th>Field</th>
+                    <th>Tipe</th>
+                    <th>Contoh</th>
+                </tr>
+                <tr>
+                    <td>educationLevel</td>
+                    <td>String</td>
+                    <td>sma, smp, sd</td>
+                </tr>
+                <tr>
+                    <td>competition</td>
+                    <td>String</td>
+                    <td>tensai, tenlicious</td>
+                </tr>
+                <tr>
+                    <td>subject</td>
+                    <td>String</td>
+                    <td>astronomy, ai, biology, dsb</td>
+                </tr>
+                <tr>
+                    <td>testLevel</td>
+                    <td>String</td>
+                    <td>national, international, provincial</td>
+                </tr>
+            </table>
+        </div>
+
+        <h2>📝 RITUAL 2: MENGUKIR NAMA</h2>
+        <div class="step-section">
+            <h3>Apa yang Terjadi?</h3>
+            <p>Peserta mengisi data pribadi & sekolah mereka di "Lempengan Batu Tulis Kuno":</p>
+            
+            <h3>Field yang Harus Diisi:</h3>
+            <table>
+                <tr>
+                    <th>Field</th>
+                    <th>Tipe</th>
+                    <th>Validasi</th>
+                </tr>
+                <tr>
+                    <td>Nama Lengkap</td>
+                    <td>Text</td>
+                    <td>Tidak boleh kosong</td>
+                </tr>
+                <tr>
+                    <td>Tanggal Lahir</td>
+                    <td>Date</td>
+                    <td>Harus ada</td>
+                </tr>
+                <tr>
+                    <td>Jenis Kelamin</td>
+                    <td>Select</td>
+                    <td>Pilih Laki-laki atau Perempuan</td>
+                </tr>
+                <tr>
+                    <td>Nama Sekolah</td>
+                    <td>Text</td>
+                    <td>Tidak boleh kosong</td>
+                </tr>
+                <tr>
+                    <td>Kelas</td>
+                    <td>Text</td>
+                    <td>Contoh: X (10 untuk SMA), VIII (8 untuk SMP)</td>
+                </tr>
+                <tr>
+                    <td>Email</td>
+                    <td>Email</td>
+                    <td>Format email valid (nama@domain.com)</td>
+                </tr>
+                <tr>
+                    <td>Nomor Telepon</td>
+                    <td>Tel</td>
+                    <td>Minimal 10 digit, format: +62-XXX-XXXX-XXXX</td>
+                </tr>
+                <tr>
+                    <td>Nama Orangtua/Wali</td>
+                    <td>Text</td>
+                    <td>Tidak boleh kosong</td>
+                </tr>
+                <tr>
+                    <td>Alamat Lengkap</td>
+                    <td>Textarea</td>
+                    <td>Tidak boleh kosong</td>
+                </tr>
+            </table>
+
+            <h3>Validasi yang Dilakukan:</h3>
+            <ul>
+                <li>✅ Pengecekan semua field tidak kosong</li>
+                <li>✅ Format email menggunakan regex: <code>/^[^\s@]+@[^\s@]+\.[^\s@]+$/</code></li>
+                <li>✅ Nomor telepon minimal 10 digit dan hanya berisi angka</li>
+                <li>✅ Pesan error spesifik untuk setiap field yang gagal</li>
+            </ul>
+        </div>
+
+        <h2>💛 RITUAL 3: MEMBERIKAN PERSEMBAHAN</h2>
+        <div class="step-section">
+            <h3>Apa yang Terjadi?</h3>
+            <p>Peserta meninjau data mereka dan menyelesaikan pembayaran di "Lempengan Emas":</p>
+
+            <h3>Fitur Ritual 3:</h3>
+            <ul>
+                <li>📋 <strong>Ringkasan Otomatis</strong>: Menampilkan semua data yang telah diisi</li>
+                <li>💳 <strong>Pilih Metode Pembayaran</strong>: Transfer Bank, QRIS, PayPal</li>
+                <li>✅ <strong>Setujui Syarat & Ketentuan</strong>: Checkbox yang harus dicentang</li>
+                <li>🎉 <strong>Submit & Dapatkan Nomor Peserta</strong>: Nomor format TENSAI-YYYY-XXXX</li>
+            </ul>
+
+            <h3>Metode Pembayaran:</h3>
+            <table>
+                <tr>
+                    <th>Metode</th>
+                    <th>Untuk Kompetisi</th>
+                    <th>Detail</th>
+                </tr>
+                <tr>
+                    <td>Transfer Bank</td>
+                    <td>Nasional & Provinsi</td>
+                    <td>Bank Mandiri 1230001234567</td>
+                </tr>
+                <tr>
+                    <td>QRIS</td>
+                    <td>Nasional & Provinsi</td>
+                    <td>Scan QR atau dompet digital</td>
+                </tr>
+                <tr>
+                    <td>PayPal</td>
+                    <td>Internasional</td>
+                    <td>Transfer USD melalui PayPal</td>
+                </tr>
+            </table>
+
+            <h3>Data yang Ditampilkan di Ringkasan:</h3>
+            <ul>
+                <li>Nama Peserta</li>
+                <li>Nama Sekolah</li>
+                <li>Kompetisi (TENSAI 15th atau TENLICIOUS 12th)</li>
+                <li>Kategori Lomba</li>
+                <li>Biaya Pendaftaran</li>
+            </ul>
+
+            <h3>Setelah Submit:</h3>
+            <p>Peserta akan menerima:</p>
+            <ul>
+                <li>🎫 <strong>Nomor Peserta Unik</strong>: Format TENSAI-2026-XXXX</li>
+                <li>📧 <strong>Email Konfirmasi</strong>: Berisi nomor peserta & instruksi</li>
+                <li>📝 <strong>Reminder</strong>: Simpan nomor peserta untuk referensi</li>
+            </ul>
+        </div>
+
+        <h2>🔄 Alur Keseluruhan Form</h2>
+        <div class="code-block">
+START (Homepage)
+    ↓
+Klik Tombol "DAFTAR SEKARANG"
+    ↓
+Ritual 1: Memilih Quest
+├─ Pilih Jenjang Pendidikan
+├─ Pilih Olimpiade
+├─ Pilih Kategori Lomba (dynamic)
+├─ Pilih Tingkat Kompetisi (dynamic)
+├─ Lihat Harga (otomatis)
+└─ Validasi → Lanjut
+
+    ↓
+Ritual 2: Mengukir Nama
+├─ Isi Data Pribadi
+├─ Isi Data Sekolah
+├─ Isi Data Kontak
+├─ Isi Data Wali
+├─ Validasi Email & Telepon → Lanjut
+
+    ↓
+Ritual 3: Memberikan Persembahan
+├─ Lihat Ringkasan
+├─ Pilih Metode Pembayaran
+├─ Setujui Syarat & Ketentuan
+├─ Validasi Checkbox → Submit
+
+    ↓
+SUKSES! 
+├─ Tampilkan Nomor Peserta
+├─ Kirim Email Konfirmasi
+└─ Kembali ke Halaman Utama
+        </div>
+
+        <h2>📊 Struktur Data Form</h2>
+        <p>Data form disimpan dalam struktur JavaScript yang nested:</p>
+        
+        <div class="code-block">
+competitionData = {
+  tensai: {
+    name: "TENSAI 15th (Akademik)",
+    sma: {
+      national: {
+        level: "SMA/MA Tingkat Nasional",
+        cost: 75000,
+        currency: "IDR",
+        subjects: [
+          { id: "astronomy", name: "Astronomi" },
+          { id: "ai", name: "Artificial Intelligence" },
+          // ... 8 kategori lagi
+        ]
+      },
+      international: {
+        level: "SMA/MA Tingkat Internasional",
+        cost: 10,
+        currency: "USD",
+        subjects: [
+          { id: "econ-intl", name: "Ekonomi Internasional" },
+          // ... 2 kategori lagi
+        ]
+      }
+    },
+    smp: {
+      provincial: {
+        level: "SMP/MTs Tingkat Provinsi",
+        cost: 70000,
+        currency: "IDR",
+        subjects: [
+          { id: "ipa", name: "IPA (Sains)" },
+          // ... 2 kategori lagi
+        ]
+      }
+    },
+    sd: {
+      city: {
+        level: "SD/MI Tingkat Kota",
+        cost: 60000,
+        currency: "IDR",
+        subjects: [...]
+      }
+    }
+  },
+  tenlicious: { /* struktur serupa */ }
+}
+        </div>
+
+        <h2>🔧 Fungsi-Fungsi Utama</h2>
+        
+        <h3>1. updateCompetitionAndSubjects()</h3>
+        <p>Mengupdate dropdown kategori & tingkat berdasarkan pilihan jenjang & olimpiade</p>
+        <div class="code-block">
+// Dipanggil saat user mengubah:
+- educationLevel dropdown
+- competition dropdown
+        </div>
+
+        <h3>2. updateCost()</h3>
+        <p>Menampilkan harga otomatis berdasarkan tingkat kompetisi yang dipilih</p>
+        <div class="code-block">
+// Format output:
+Rp 75,000          // Untuk kompetisi IDR
+$ 10               // Untuk kompetisi USD
+        </div>
+
+        <h3>3. validateStep(step)</h3>
+        <p>Validasi semua field sesuai step mana yang sedang diisi</p>
+        <div class="code-block">
+// Validasi Step 1: educationLevel, competition, subject, testLevel
+// Validasi Step 2: fullName, email, phone, dll (9 field)
+// Validasi Step 3: terms checkbox
+// Return: true jika valid, false jika ada error
+        </div>
+
+        <h3>4. nextStep(step) & prevStep(step)</h3>
+        <p>Navigasi antar step form dengan validasi sebelum lanjut</p>
+
+        <h3>5. submitRegistration()</h3>
+        <p>Submit form dan tampilkan nomor peserta unik</p>
+
+        <h2>⚡ Teknologi yang Digunakan</h2>
+        <ul>
+            <li><strong>HTML5</strong>: Struktur semantic form</li>
+            <li><strong>CSS3</strong>: Styling Magical Forest dengan gradient, shadow, animasi</li>
+            <li><strong>Vanilla JavaScript</strong>: Event listeners, DOM manipulation, validasi</li>
+            <li><strong>No Dependencies</strong>: Tidak butuh library eksternal</li>
+        </ul>
+
+        <h2>📱 Responsive Design</h2>
+        <p>Form dioptimalkan untuk semua ukuran layar:</p>
+        <table>
+            <tr>
+                <th>Breakpoint</th>
+                <th>Ukuran</th>
+                <th>Optimasi</th>
+            </tr>
+            <tr>
+                <td>Mobile</td>
+                <td>&lt; 480px</td>
+                <td>Single column, font lebih kecil</td>
+            </tr>
+            <tr>
+                <td>Tablet</td>
+                <td>480px - 768px</td>
+                <td>Flexible padding</td>
+            </tr>
+            <tr>
+                <td>Desktop</td>
+                <td>&gt; 768px</td>
+                <td>Full width (max 600px container)</td>
+            </tr>
+        </table>
+
+        <h2>🎨 Styling Form</h2>
+        <p>Form menggunakan CSS Variables untuk konsistensi tema:</p>
+        <div class="code-block">
+/* Warna Magical Forest */
+--emerald-dark: #0d4b35
+--emerald-light: #3fb983
+--purple-accent: #5a3a7f
+--gold-magic: #d4af37
+--text-dark: #1a1a1a
+--bg-light: #f5f5f0
+
+/* Efek Visual */
+--glow-shadow: 0 0 20px rgba(212, 175, 55, 0.6)
+--transition: all 0.3s ease
+        </div>
+
+        <h2>✅ Checklist Implementasi</h2>
+        <ul>
+            <li>✅ Form HTML dengan 3 steps</li>
+            <li>✅ Data struktur kompetisi di JavaScript</li>
+            <li>✅ Dynamic dropdown untuk kategori & tingkat</li>
+            <li>✅ Automatic price calculation</li>
+            <li>✅ Form validation per step</li>
+            <li>✅ Success message dengan nomor peserta</li>
+            <li>✅ CSS styling dengan Magical Forest theme</li>
+            <li>✅ Responsive design (mobile, tablet, desktop)</li>
+            <li>✅ Progress indicator</li>
+            <li>✅ Payment method selection</li>
+        </ul>
+
+        <h2>🚀 Langkah Selanjutnya</h2>
+        <ol>
+            <li><strong>Backend Integration</strong>: Simpan data ke database</li>
+            <li><strong>Email Confirmation</strong>: Kirim email otomatis dengan nomor peserta</li>
+            <li><strong>Payment Gateway</strong>: Integrasi Stripe, PayPal, dll</li>
+            <li><strong>Admin Dashboard</strong>: Lihat daftar peserta & pembayaran</li>
+            <li><strong>SMS Notification</strong>: Notifikasi via WhatsApp/SMS</li>
+            <li><strong>Export Data</strong>: Export peserta ke Excel</li>
+        </ol>
+
+        <h2>📚 File yang Berkaitan</h2>
+        <ul>
+            <li><a href="register.html" class="nav-link">register.html</a> - Form HTML</li>
+            <li><a href="css/styles.css" class="nav-link">css/styles.css</a> - Styling form</li>
+            <li><a href="js/script.js" class="nav-link">js/script.js</a> - JavaScript logic</li>
+            <li><a href="README_TENSAILICIOUS.md" class="nav-link">README_TENSAILICIOUS.md</a> - Dokumentasi lengkap</li>
+        </ul>
+
+        <p style="margin-top: 3rem; text-align: center; color: #0d4b35; font-size: 1.1rem; font-weight: 600;">
+            🌲 Selamat datang di Hutan Magis! Semoga kompetisi menjadi pengalaman yang tak terlupakan 🌲
+        </p>
+    </div>
+</body>
+</html>

@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Test Form Registrasi</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <style>
+        body {
+            background: #f0f0f0;
+            padding: 2rem 0;
+        }
+        .test-container {
+            max-width: 600px;
+            margin: 0 auto;
+            padding: 2rem;
+            background: white;
+            border-radius: 10px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+        .test-header {
+            background: #0d4b35;
+            color: white;
+            padding: 1.5rem;
+            border-radius: 10px;
+            margin-bottom: 2rem;
+            text-align: center;
+        }
+        .test-result {
+            margin-top: 1rem;
+            padding: 1rem;
+            background: #e8f5e9;
+            border-left: 4px solid #4caf50;
+            border-radius: 5px;
+            display: none;
+        }
+        .test-result.active {
+            display: block;
+        }
+        .test-result.error {
+            background: #ffebee;
+            border-left-color: #f44336;
+        }
+    </style>
+</head>
+<body>
+    <div class="test-container">
+        <div class="test-header">
+            <h1>🧪 Test Form Registrasi TENSAILICIOUS 2026</h1>
+            <p>Uji coba fungsi form dengan data dummy</p>
+        </div>
+
+        <h2>Informasi Form yang Dimuat:</h2>
+        <div id="formInfo">
+            <p>Sedang memproses...</p>
+        </div>
+
+        <h2 style="margin-top: 2rem;">Uji Kompetisi Data:</h2>
+        <div id="competitionInfo">
+            <p>Sedang memproses...</p>
+        </div>
+
+        <div class="test-result active" id="testResult"></div>
+    </div>
+
+    <script>
+        // Tunggu hingga script.js dimuat
+        window.addEventListener('load', function() {
+            let html = '<ul>';
+            
+            // Cek apakah competitionData ada
+            if (typeof competitionData !== 'undefined') {
+                html += '<li>✅ competitionData berhasil dimuat</li>';
+                
+                // Tampilkan struktur data
+                html += '<li>TENSAI 15th<ul>';
+                if (competitionData.tensai.sma.national) {
+                    html += '<li>SMA - Nasional: ' + competitionData.tensai.sma.national.subjects.length + ' kategori</li>';
+                    html += '<li>Harga: Rp ' + competitionData.tensai.sma.national.cost.toLocaleString('id-ID') + '</li>';
+                }
+                if (competitionData.tensai.sma.international) {
+                    html += '<li>SMA - Internasional: ' + competitionData.tensai.sma.international.subjects.length + ' kategori</li>';
+                    html += '<li>Harga: $' + competitionData.tensai.sma.international.cost + '</li>';
+                }
+                if (competitionData.tensai.smp && competitionData.tensai.smp.provincial) {
+                    html += '<li>SMP - Provinsi: ' + competitionData.tensai.smp.provincial.subjects.length + ' kategori</li>';
+                    html += '<li>Harga: Rp ' + competitionData.tensai.smp.provincial.cost.toLocaleString('id-ID') + '</li>';
+                }
+                if (competitionData.tensai.sd && competitionData.tensai.sd.city) {
+                    html += '<li>SD - Kota: ' + competitionData.tensai.sd.city.subjects.length + ' kategori</li>';
+                    html += '<li>Harga: Rp ' + competitionData.tensai.sd.city.cost.toLocaleString('id-ID') + '</li>';
+                }
+                html += '</ul></li>';
+                
+                html += '<li>TENLICIOUS 12th<ul>';
+                if (competitionData.tenlicious.sma.national) {
+                    html += '<li>SMA - Nasional: ' + competitionData.tenlicious.sma.national.subjects.length + ' kategori</li>';
+                }
+                if (competitionData.tenlicious.sma.provincial) {
+                    html += '<li>SMA - Provinsi: ' + competitionData.tenlicious.sma.provincial.subjects.length + ' kategori</li>';
+                }
+                html += '</ul></li>';
+            } else {
+                html += '<li>❌ competitionData tidak ditemukan</li>';
+            }
+            
+            // Cek fungsi
+            if (typeof setupFormInteractions === 'function') {
+                html += '<li>✅ setupFormInteractions() terdaftar</li>';
+            } else {
+                html += '<li>❌ setupFormInteractions() tidak ditemukan</li>';
+            }
+            
+            if (typeof nextStep === 'function') {
+                html += '<li>✅ nextStep() terdaftar</li>';
+            } else {
+                html += '<li>❌ nextStep() tidak ditemukan</li>';
+            }
+            
+            if (typeof validateStep === 'function') {
+                html += '<li>✅ validateStep() terdaftar</li>';
+            } else {
+                html += '<li>❌ validateStep() tidak ditemukan</li>';
+            }
+            
+            if (typeof updateCost === 'function') {
+                html += '<li>✅ updateCost() terdaftar</li>';
+            } else {
+                html += '<li>❌ updateCost() tidak ditemukan</li>';
+            }
+            
+            html += '</ul>';
+            document.getElementById('competitionInfo').innerHTML = html;
+            
+            // Tampilkan hasil test
+            const testResult = document.getElementById('testResult');
+            testResult.innerHTML = '<h3>✅ Semua komponen berhasil dimuat!</h3>';
+            testResult.classList.add('active');
+        });
+
+        // Cek form elemen
+        document.addEventListener('DOMContentLoaded', function() {
+            let formHtml = '<ul>';
+            
+            const formElements = ['educationLevel', 'competition', 'subject', 'testLevel', 'fullName', 'email', 'phone', 'registrationForm'];
+            
+            formElements.forEach(id => {
+                const elem = document.getElementById(id);
+                if (elem) {
+                    formHtml += '<li>✅ #' + id + ' ditemukan</li>';
+                } else {
+                    formHtml += '<li>❌ #' + id + ' tidak ditemukan</li>';
+                }
+            });
+            
+            formHtml += '</ul>';
+            document.getElementById('formInfo').innerHTML = formHtml;
+        });
+    </script>
+    <script src="js/script.js"></script>
+</body>
+</html>

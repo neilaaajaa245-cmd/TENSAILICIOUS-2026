@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Medal Tally - Olimpiade</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-brand">
+                <h1>🏅 Olimpiade</h1>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="events.html">Events</a></li>
+                <li><a href="athletes.html">Athletes</a></li>
+                <li><a href="medals.html" class="active">Medal Tally</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <div class="page-header">
+        <h2>Medal Tally</h2>
+        <p>Current medal standings and rankings</p>
+    </div>
+
+    <section class="medals-container">
+        <div class="container">
+            <div class="sort-buttons">
+                <button class="sort-btn active" data-sort="total">Sort by Total</button>
+                <button class="sort-btn" data-sort="gold">Sort by Gold</button>
+                <button class="sort-btn" data-sort="country">Sort by Country</button>
+            </div>
+
+            <table class="medal-table" id="medalTable">
+                <thead>
+                    <tr>
+                        <th>Rank</th>
+                        <th>Country</th>
+                        <th>🥇 Gold</th>
+                        <th>🥈 Silver</th>
+                        <th>🥉 Bronze</th>
+                        <th>Total</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr class="medal-row">
+                        <td>1</td>
+                        <td><strong>🇨🇳 China</strong></td>
+                        <td class="gold">45</td>
+                        <td class="silver">32</td>
+                        <td class="bronze">28</td>
+                        <td><strong>105</strong></td>
+                    </tr>
+                    <tr class="medal-row">
+                        <td>2</td>
+                        <td><strong>🇺🇸 United States</strong></td>
+                        <td class="gold">42</td>
+                        <td class="silver">38</td>
+                        <td class="bronze">35</td>
+                        <td><strong>115</strong></td>
+                    </tr>
+                    <tr class="medal-row">
+                        <td>3</td>
+                        <td><strong>🇬🇧 Great Britain</strong></td>
+                        <td class="gold">28</td>
+                        <td class="silver">25</td>
+                        <td class="bronze">22</td>
+                        <td><strong>75</strong></td>
+                    </tr>
+                    <tr class="medal-row">
+                        <td>4</td>
+                        <td><strong>🇯🇵 Japan</strong></td>
+                        <td class="gold">25</td>
+                        <td class="silver">18</td>
+                        <td class="bronze">16</td>
+                        <td><strong>59</strong></td>
+                    </tr>
+                    <tr class="medal-row">
+                        <td>5</td>
+                        <td><strong>🇫🇷 France</strong></td>
+                        <td class="gold">23</td>
+                        <td class="silver">26</td>
+                        <td class="bronze">20</td>
+                        <td><strong>69</strong></td>
+                    </tr>
+                    <tr class="medal-row">
+                        <td>6</td>
+                        <td><strong>🇦🇺 Australia</strong></td>
+                        <td class="gold">18</td>
+                        <td class="silver">22</td>
+                        <td class="bronze">21</td>
+                        <td><strong>61</strong></td>
+                    </tr>
+                    <tr class="medal-row">
+                        <td>7</td>
+                        <td><strong>🇩🇪 Germany</strong></td>
+                        <td class="gold">22</td>
+                        <td class="silver">20</td>
+                        <td class="bronze">19</td>
+                        <td><strong>61</strong></td>
+                    </tr>
+                    <tr class="medal-row">
+                        <td>8</td>
+                        <td><strong>🇰🇷 South Korea</strong></td>
+                        <td class="gold">16</td>
+                        <td class="silver">12</td>
+                        <td class="bronze">14</td>
+                        <td><strong>42</strong></td>
+                    </tr>
+                    <tr class="medal-row">
+                        <td>9</td>
+                        <td><strong>🇮🇹 Italy</strong></td>
+                        <td class="gold">14</td>
+                        <td class="silver">16</td>
+                        <td class="bronze">15</td>
+                        <td><strong>45</strong></td>
+                    </tr>
+                    <tr class="medal-row">
+                        <td>10</td>
+                        <td><strong>🇪🇸 Spain</strong></td>
+                        <td class="gold">12</td>
+                        <td class="silver">14</td>
+                        <td class="bronze">12</td>
+                        <td><strong>38</strong></td>
+                    </tr>
+                    <tr class="medal-row">
+                        <td>11</td>
+                        <td><strong>🇷🇺 Russia</strong></td>
+                        <td class="gold">11</td>
+                        <td class="silver">10</td>
+                        <td class="bronze">13</td>
+                        <td><strong>34</strong></td>
+                    </tr>
+                    <tr class="medal-row">
+                        <td>12</td>
+                        <td><strong>🇧🇷 Brazil</strong></td>
+                        <td class="gold">9</td>
+                        <td class="silver">8</td>
+                        <td class="bronze">11</td>
+                        <td><strong>28</strong></td>
+                    </tr>
+                    <tr class="medal-row">
+                        <td>13</td>
+                        <td><strong>🇰🇪 Kenya</strong></td>
+                        <td class="gold">8</td>
+                        <td class="silver">6</td>
+                        <td class="bronze">9</td>
+                        <td><strong>23</strong></td>
+                    </tr>
+                    <tr class="medal-row">
+                        <td>14</td>
+                        <td><strong>🇲🇦 Morocco</strong></td>
+                        <td class="gold">7</td>
+                        <td class="silver">5</td>
+                        <td class="bronze">8</td>
+                        <td><strong>20</strong></td>
+                    </tr>
+                    <tr class="medal-row">
+                        <td>15</td>
+                        <td><strong>🇨🇦 Canada</strong></td>
+                        <td class="gold">6</td>
+                        <td class="silver">9</td>
+                        <td class="bronze">7</td>
+                        <td><strong>22</strong></td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <div class="medal-stats">
+                <h3>Key Statistics</h3>
+                <div class="stats-grid">
+                    <div class="stat-box">
+                        <h4>Total Gold Medals</h4>
+                        <p class="stat-number">328</p>
+                    </div>
+                    <div class="stat-box">
+                        <h4>Countries with Medals</h4>
+                        <p class="stat-number">87</p>
+                    </div>
+                    <div class="stat-box">
+                        <h4>Medal Events</h4>
+                        <p class="stat-number">328</p>
+                    </div>
+                    <div class="stat-box">
+                        <h4>Athletes Medaled</h4>
+                        <p class="stat-number">984</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 Olimpiade. All rights reserved.</p>
+            <div class="footer-links">
+                <a href="#">Privacy Policy</a>
+                <a href="#">Terms of Service</a>
+                <a href="#">Contact Us</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

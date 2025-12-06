@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registrasi - Altar Sumpah</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-brand">
+                <h1>⚡ TENSAILICIOUS 2026</h1>
+                <p class="subtitle">Magical Forest</p>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">TENSAILICIOUS</a></li>
+                <li><a href="tensai.html" class="nav-link">Tensai 15th</a></li>
+                <li><a href="tenlicious.html" class="nav-link">Tenlicious 12th</a></li>
+                <li><a href="schedule.html" class="nav-link">Jadwal & Lokasi</a></li>
+                <li><a href="register.html" class="nav-link register-btn active">Daftar Sekarang</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="header-content">
+            <h1 class="glow-effect">🕯️ ALTAR SUMPAH</h1>
+            <p>Registrasi Pencari Pengetahuan</p>
+            <p class="header-desc">Lengkapi Tiga Ritual Awal untuk Memulai Quest Anda di Hutan Magis</p>
+        </div>
+    </section>
+
+    <!-- Registration Form Section -->
+    <section class="registration-section">
+        <div class="container">
+            <div class="form-container">
+                <div class="progress-indicator">
+                    <div class="progress-step active" id="step1-indicator">
+                        <span class="step-number">1</span>
+                        <span class="step-label">Pilih Quest</span>
+                    </div>
+                    <div class="progress-line"></div>
+                    <div class="progress-step" id="step2-indicator">
+                        <span class="step-number">2</span>
+                        <span class="step-label">Data Pribadi</span>
+                    </div>
+                    <div class="progress-line"></div>
+                    <div class="progress-step" id="step3-indicator">
+                        <span class="step-number">3</span>
+                        <span class="step-label">Pembayaran</span>
+                    </div>
+                </div>
+
+                <form id="registrationForm" class="altar-form">
+                    <!-- STEP 1: Choose Competition -->
+                    <div class="form-step active" id="step1">
+                        <h2 class="ritual-title">⚔️ RITUAL 1: MEMILIH QUEST</h2>
+                        <p class="ritual-desc">Pilih Jenjang, Lomba, dan Tingkat Kompetisi Anda</p>
+
+                        <div class="form-group">
+                            <label for="educationLevel">Jenjang Pendidikan:</label>
+                            <select id="educationLevel" name="educationLevel" required>
+                                <option value="">-- Pilih Jenjang --</option>
+                                <option value="sma">SMA / MA</option>
+                                <option value="smp">SMP / MTs</option>
+                                <option value="sd">SD / MI</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="competition">Olimpiade:</label>
+                            <select id="competition" name="competition" required>
+                                <option value="">-- Pilih Olimpiade --</option>
+                                <option value="tensai">TENSAI 15th (Akademik)</option>
+                                <option value="tenlicious">TENLICIOUS 12th (Non-Akademik)</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="subject">Mata Pelajaran / Kategori Lomba:</label>
+                            <select id="subject" name="subject" required>
+                                <option value="">-- Pilih Kategori --</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="testLevel">Tingkat Kompetisi:</label>
+                            <select id="testLevel" name="testLevel" required>
+                                <option value="">-- Pilih Tingkat --</option>
+                            </select>
+                        </div>
+
+                        <div class="cost-display">
+                            <h3>Biaya Pendaftaran:</h3>
+                            <p id="costAmount" class="cost-amount">Rp 0</p>
+                            <p id="costCurrency" class="cost-currency"></p>
+                        </div>
+
+                        <button type="button" class="btn-next" onclick="nextStep(1)">Lanjutkan →</button>
+                    </div>
+
+                    <!-- STEP 2: Personal Data -->
+                    <div class="form-step" id="step2">
+                        <h2 class="ritual-title">📝 RITUAL 2: MENGUKIR NAMA</h2>
+                        <p class="ritual-desc">Isi Data Pribadi Anda di Lempengan Batu Tulis Kuno</p>
+
+                        <div class="form-group">
+                            <label for="fullName">Nama Lengkap:</label>
+                            <input type="text" id="fullName" name="fullName" placeholder="Masukkan nama lengkap" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="dateOfBirth">Tanggal Lahir:</label>
+                            <input type="date" id="dateOfBirth" name="dateOfBirth" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="gender">Jenis Kelamin:</label>
+                            <select id="gender" name="gender" required>
+                                <option value="">-- Pilih --</option>
+                                <option value="male">Laki-laki</option>
+                                <option value="female">Perempuan</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="school">Nama Sekolah / Madrasah:</label>
+                            <input type="text" id="school" name="school" placeholder="Masukkan nama sekolah" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="grade">Kelas / Tingkat:</label>
+                            <input type="text" id="grade" name="grade" placeholder="Contoh: X / 10" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email">Email:</label>
+                            <input type="email" id="email" name="email" placeholder="Masukkan email aktif" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="phone">Nomor Telepon / WhatsApp:</label>
+                            <input type="tel" id="phone" name="phone" placeholder="+62 xxx-xxxx-xxxx" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="guardian">Nama Orangtua / Wali:</label>
+                            <input type="text" id="guardian" name="guardian" placeholder="Masukkan nama orangtua" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="address">Alamat Lengkap:</label>
+                            <textarea id="address" name="address" placeholder="Jalan, Nomor, Kelurahan, Kecamatan, Kota, Provinsi" rows="3" required></textarea>
+                        </div>
+
+                        <div class="form-buttons">
+                            <button type="button" class="btn-prev" onclick="prevStep(1)">← Kembali</button>
+                            <button type="button" class="btn-next" onclick="nextStep(2)">Lanjutkan →</button>
+                        </div>
+                    </div>
+
+                    <!-- STEP 3: Payment -->
+                    <div class="form-step" id="step3">
+                        <h2 class="ritual-title">💛 RITUAL 3: MEMBERIKAN PERSEMBAHAN</h2>
+                        <p class="ritual-desc">Selesaikan Pembayaran di Lempengan Emas</p>
+
+                        <div class="payment-summary">
+                            <h3>Ringkasan Pendaftaran:</h3>
+                            <div class="summary-item">
+                                <span>Nama Peserta:</span>
+                                <span id="summaryName">-</span>
+                            </div>
+                            <div class="summary-item">
+                                <span>Sekolah:</span>
+                                <span id="summarySchool">-</span>
+                            </div>
+                            <div class="summary-item">
+                                <span>Kompetisi:</span>
+                                <span id="summaryCompetition">-</span>
+                            </div>
+                            <div class="summary-item">
+                                <span>Kategori Lomba:</span>
+                                <span id="summarySubject">-</span>
+                            </div>
+                            <div class="summary-item">
+                                <span>Biaya:</span>
+                                <span id="summaryFee">-</span>
+                            </div>
+                        </div>
+
+                        <div class="payment-methods">
+                            <h3>Pilih Metode Pembayaran:</h3>
+
+                            <div class="payment-option">
+                                <input type="radio" id="transfer" name="paymentMethod" value="transfer" checked>
+                                <label for="transfer">
+                                    <span class="payment-icon">🏦</span>
+                                    <span class="payment-name">Transfer Bank / Rek</span>
+                                </label>
+                            </div>
+
+                            <div class="payment-option">
+                                <input type="radio" id="qris" name="paymentMethod" value="qris">
+                                <label for="qris">
+                                    <span class="payment-icon">📱</span>
+                                    <span class="payment-name">QRIS / Dompet Digital</span>
+                                </label>
+                            </div>
+
+                            <div class="payment-option" id="intlPaymentOption">
+                                <input type="radio" id="paypal" name="paymentMethod" value="paypal">
+                                <label for="paypal">
+                                    <span class="payment-icon">🌐</span>
+                                    <span class="payment-name">PayPal (untuk Internasional)</span>
+                                </label>
+                            </div>
+                        </div>
+
+                        <div id="paymentDetails" class="payment-details">
+                            <h3>Detail Pembayaran:</h3>
+                            <div class="bank-info">
+                                <p><strong>Bank:</strong> Bank Mandiri</p>
+                                <p><strong>Nomor Rekening:</strong> 1230001234567</p>
+                                <p><strong>Atas Nama:</strong> Panitia TENSAILICIOUS 2026</p>
+                                <p class="important-note">⚠️ Cantumkan nomor pendaftaran Anda saat transfer!</p>
+                            </div>
+                        </div>
+
+                        <div class="terms-check">
+                            <input type="checkbox" id="terms" name="terms" required>
+                            <label for="terms">
+                                Saya setuju dengan Syarat & Ketentuan TENSAILICIOUS 2026 dan siap mengikuti kompetisi dengan integritas penuh.
+                            </label>
+                        </div>
+
+                        <div class="form-buttons">
+                            <button type="button" class="btn-prev" onclick="prevStep(2)">← Kembali</button>
+                            <button type="submit" class="btn-submit" onclick="submitRegistration()">
+                                <span class="button-glow"></span>
+                                🕯️ IKRAR SUMPAH & BAYAR
+                            </button>
+                        </div>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Important Notes Section -->
+    <section class="important-section">
+        <div class="container">
+            <h2 class="section-title">📌 INFORMASI PENTING</h2>
+            <div class="info-box">
+                <p>✅ <strong>Konfirmasi Email:</strong> Anda akan menerima email konfirmasi berisi nomor peserta dan detail lebih lanjut.</p>
+                <p>✅ <strong>Pembayaran Terbatas:</strong> Pendaftaran ditutup 7 hari sebelum tanggal ujian.</p>
+                <p>✅ <strong>Tidak Ada Pengembalian Dana:</strong> Biaya pendaftaran tidak dapat dikembalikan setelah mengikuti ujian penyisihan.</p>
+                <p>✅ <strong>Peserta Online:</strong> Link dan kode akses akan dikirim 2 hari sebelum ujian.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>REGISTRASI</h4>
+                    <p>Daftar sebagai Pencari Pengetahuan TENSAILICIOUS 2026</p>
+                </div>
+                <div class="footer-section">
+                    <h4>KONTAK</h4>
+                    <p>Email: info@tensailicious.id</p>
+                    <p>Telp: +62-XXX-XXX-XXXX</p>
+                </div>
+                <div class="footer-section">
+                    <h4>KEMBALI</h4>
+                    <p><a href="index.html">← Kembali ke Halaman Utama</a></p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 TENSAILICIOUS. Semua hak dilindungi.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

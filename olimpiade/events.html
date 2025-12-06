@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Events - Olimpiade</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-brand">
+                <h1>🏅 Olimpiade</h1>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="events.html" class="active">Events</a></li>
+                <li><a href="athletes.html">Athletes</a></li>
+                <li><a href="medals.html">Medal Tally</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <div class="page-header">
+        <h2>Olympic Events</h2>
+        <p>Explore all 328 events across different categories</p>
+    </div>
+
+    <section class="events-container">
+        <div class="container">
+            <div class="filter-buttons">
+                <button class="filter-btn active" data-filter="all">All Events</button>
+                <button class="filter-btn" data-filter="track">Track & Field</button>
+                <button class="filter-btn" data-filter="swimming">Swimming</button>
+                <button class="filter-btn" data-filter="team">Team Sports</button>
+                <button class="filter-btn" data-filter="gymnastics">Gymnastics</button>
+            </div>
+
+            <div class="events-grid" id="eventsGrid">
+                <!-- Track & Field Events -->
+                <div class="event-card" data-category="track">
+                    <div class="event-card-header">
+                        <span class="event-category">Track & Field</span>
+                        <span class="event-medal">🥇🥈🥉</span>
+                    </div>
+                    <h3>Men's 100m Sprint</h3>
+                    <p>Fastest speed competition on track</p>
+                    <p class="event-schedule">📅 Day 3 | ⏰ 20:00 UTC</p>
+                </div>
+
+                <div class="event-card" data-category="track">
+                    <div class="event-card-header">
+                        <span class="event-category">Track & Field</span>
+                        <span class="event-medal">🥇🥈🥉</span>
+                    </div>
+                    <h3>Women's 100m Sprint</h3>
+                    <p>Fastest speed competition for women</p>
+                    <p class="event-schedule">📅 Day 4 | ⏰ 19:30 UTC</p>
+                </div>
+
+                <div class="event-card" data-category="track">
+                    <div class="event-card-header">
+                        <span class="event-category">Track & Field</span>
+                        <span class="event-medal">🥇🥈🥉</span>
+                    </div>
+                    <h3>Men's Marathon</h3>
+                    <p>42.195 km endurance race</p>
+                    <p class="event-schedule">📅 Day 8 | ⏰ 08:00 UTC</p>
+                </div>
+
+                <div class="event-card" data-category="track">
+                    <div class="event-card-header">
+                        <span class="event-category">Track & Field</span>
+                        <span class="event-medal">🥇🥈🥉</span>
+                    </div>
+                    <h3>Women's 1500m</h3>
+                    <p>Middle-distance running event</p>
+                    <p class="event-schedule">📅 Day 7 | ⏰ 20:15 UTC</p>
+                </div>
+
+                <!-- Swimming Events -->
+                <div class="event-card" data-category="swimming">
+                    <div class="event-card-header">
+                        <span class="event-category">Swimming</span>
+                        <span class="event-medal">🥇🥈🥉</span>
+                    </div>
+                    <h3>Men's 100m Freestyle</h3>
+                    <p>Sprint swimming in pool</p>
+                    <p class="event-schedule">📅 Day 2 | ⏰ 19:00 UTC</p>
+                </div>
+
+                <div class="event-card" data-category="swimming">
+                    <div class="event-card-header">
+                        <span class="event-category">Swimming</span>
+                        <span class="event-medal">🥇🥈🥉</span>
+                    </div>
+                    <h3>Women's 200m Backstroke</h3>
+                    <p>Backstroke swimming event</p>
+                    <p class="event-schedule">📅 Day 3 | ⏰ 20:30 UTC</p>
+                </div>
+
+                <div class="event-card" data-category="swimming">
+                    <div class="event-card-header">
+                        <span class="event-category">Swimming</span>
+                        <span class="event-medal">🥇🥈🥉</span>
+                    </div>
+                    <h3>Men's 200m Butterfly</h3>
+                    <p>Technical swimming stroke</p>
+                    <p class="event-schedule">📅 Day 5 | ⏰ 19:45 UTC</p>
+                </div>
+
+                <div class="event-card" data-category="swimming">
+                    <div class="event-card-header">
+                        <span class="event-category">Swimming</span>
+                        <span class="event-medal">🥇🥈🥉</span>
+                    </div>
+                    <h3>Women's 400m Freestyle</h3>
+                    <p>Medium-distance freestyle race</p>
+                    <p class="event-schedule">📅 Day 2 | ⏰ 18:30 UTC</p>
+                </div>
+
+                <!-- Team Sports -->
+                <div class="event-card" data-category="team">
+                    <div class="event-card-header">
+                        <span class="event-category">Team Sports</span>
+                        <span class="event-medal">🥇🥈🥉</span>
+                    </div>
+                    <h3>Men's Basketball</h3>
+                    <p>5v5 indoor basketball tournament</p>
+                    <p class="event-schedule">📅 Days 3-16 | ⏰ 18:00 UTC</p>
+                </div>
+
+                <div class="event-card" data-category="team">
+                    <div class="event-card-header">
+                        <span class="event-category">Team Sports</span>
+                        <span class="event-medal">🥇🥈🥉</span>
+                    </div>
+                    <h3>Women's Volleyball</h3>
+                    <p>6v6 indoor volleyball competition</p>
+                    <p class="event-schedule">📅 Days 1-16 | ⏰ 15:00 UTC</p>
+                </div>
+
+                <div class="event-card" data-category="team">
+                    <div class="event-card-header">
+                        <span class="event-category">Team Sports</span>
+                        <span class="event-medal">🥇🥈🥉</span>
+                    </div>
+                    <h3>Men's Football</h3>
+                    <p>11v11 outdoor football tournament</p>
+                    <p class="event-schedule">📅 Days 2-15 | ⏰ 20:00 UTC</p>
+                </div>
+
+                <div class="event-card" data-category="team">
+                    <div class="event-card-header">
+                        <span class="event-category">Team Sports</span>
+                        <span class="event-medal">🥇🥈🥉</span>
+                    </div>
+                    <h3>Women's Tennis Doubles</h3>
+                    <p>2v2 outdoor tennis competition</p>
+                    <p class="event-schedule">📅 Days 4-12 | ⏰ 10:00 UTC</p>
+                </div>
+
+                <!-- Gymnastics Events -->
+                <div class="event-card" data-category="gymnastics">
+                    <div class="event-card-header">
+                        <span class="event-category">Gymnastics</span>
+                        <span class="event-medal">🥇🥈🥉</span>
+                    </div>
+                    <h3>Women's Artistic Gymnastics</h3>
+                    <p>Floor, vault, beam, and bars</p>
+                    <p class="event-schedule">📅 Day 5 | ⏰ 14:00 UTC</p>
+                </div>
+
+                <div class="event-card" data-category="gymnastics">
+                    <div class="event-card-header">
+                        <span class="event-category">Gymnastics</span>
+                        <span class="event-medal">🥇🥈🥉</span>
+                    </div>
+                    <h3>Men's Artistic Gymnastics</h3>
+                    <p>Floor, pommel horse, rings, and bars</p>
+                    <p class="event-schedule">📅 Day 6 | ⏰ 15:30 UTC</p>
+                </div>
+
+                <div class="event-card" data-category="gymnastics">
+                    <div class="event-card-header">
+                        <span class="event-category">Gymnastics</span>
+                        <span class="event-medal">🥇🥈🥉</span>
+                    </div>
+                    <h3>Trampoline Gymnastics</h3>
+                    <p>High-flying acrobatic competition</p>
+                    <p class="event-schedule">📅 Day 7 | ⏰ 16:00 UTC</p>
+                </div>
+
+                <div class="event-card" data-category="gymnastics">
+                    <div class="event-card-header">
+                        <span class="event-category">Gymnastics</span>
+                        <span class="event-medal">🥇🥈🥉</span>
+                    </div>
+                    <h3>Rhythmic Gymnastics</h3>
+                    <p>Dance with ribbons, balls, and hoops</p>
+                    <p class="event-schedule">📅 Day 4 | ⏰ 13:00 UTC</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 Olimpiade. All rights reserved.</p>
+            <div class="footer-links">
+                <a href="#">Privacy Policy</a>
+                <a href="#">Terms of Service</a>
+                <a href="#">Contact Us</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
